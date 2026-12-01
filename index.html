@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overtime Signup</title>
+<style>
+  body{font-family:system-ui,-apple-system,sans-serif;max-width:520px;margin:0 auto;padding:24px;line-height:1.4}
+  h1{font-size:1.5rem}
+  label{display:block;padding:12px 0;font-size:1.1rem}
+  input[type=text]{width:100%;box-sizing:border-box;padding:12px;font:inherit;border:1px solid #aaa;border-radius:8px}
+  input[type=checkbox]{width:22px;height:22px;vertical-align:middle;margin-right:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:120px;padding:12px;font:inherit;border:1px solid #aaa;border-radius:8px}
+  button{width:100%;margin-top:18px;padding:14px;border:0;border-radius:8px;font-size:1.05rem;cursor:pointer}
+  .note{font-size:.9rem;opacity:.75}
+</style>
+</head>
+<body>
+<h1>Overtime Signup</h1>
+<form action="https://formsubmit.co/Juan.g.Alvarez@vw.com" method="POST">
+  <input type="hidden" name="_cc" value="Moise.Pierre@vw.com">
+  <input type="hidden" name="_subject" value="OVERTIME SIGNUP">
+  <input type="hidden" name="_template" value="table">
+  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+  <label for="employee-name">Name</label>
+  <input id="employee-name" type="text" name="Employee name" placeholder="Enter your name" required>
+
+  <h2>Select the days</h2>
+  <label><input type="checkbox" name="Available days" value="Monday"> Monday</label>
+  <label><input type="checkbox" name="Available days" value="Tuesday"> Tuesday</label>
+  <label><input type="checkbox" name="Available days" value="Wednesday"> Wednesday</label>
+  <label><input type="checkbox" name="Available days" value="Thursday"> Thursday</label>
+  <label><input type="checkbox" name="Available days" value="Friday"> Friday</label>
+  <label><input type="checkbox" name="Available days" value="Saturday"> Saturday</label>
+
+  <h2>Additional text</h2>
+  <textarea name="Additional information" placeholder="Add any additional information..."></textarea>
+
+  <button type="submit">Submit</button>
+</form>
+<p class="note">Your overtime signup will be emailed automatically to the supervisors when you submit this form.</p>
+</body>
+</html>
